@@ -2,7 +2,7 @@
 
 <br/>
 
-## [Regis.gg](https://regis.gg/) is inspired by chess and modern RTS games
+## [Regis.gg](https://regis.gg/) is inspired by Chess and modern RTS games
 
 - **Regis** is played with standard chess pieces, but adopts aspects from RTS
 - There are **build orders** — rushes, greedy economic plays, cheesy all-ins, etc
@@ -58,12 +58,12 @@
 
 ### Consider a simple build order: *"The Knight Rush"*
 
-1. Recruit a pawn onto your nearest (🌾 resource 1) claim.
-    - that will double your income right away, that's a good move.
-1. Recruit another pawn to also stake the (♞ knight) claim.
-    - staking that claim will cost some more cash, you may need to pass a couple turns to save up for it.
-1. Recruit a couple of knights, when you've got enough money for it.
-    - send 'em in to devastate a greedy opponent
+1. **Recruit a pawn onto your nearest `🌾 resource 1` claim.**  
+  That will double your income right away, that's a good move.
+1. **Recruit another pawn to also stake the `♞ knight` claim.**  
+  Staking that claim will cost some more cash, you may need to pass a couple turns to save up for it.
+1. **Recruit a couple of knights, when you've got enough money for it.**  
+  Send 'em in to devastate a greedy opponent.
 
 The knight rush is strong against players with an economic build, or players that are trying to rush you with bishops — but it's weak against enemy rook rushes, or enemies who are playing more "standard" by scouting you early and who react fast enough.
 
